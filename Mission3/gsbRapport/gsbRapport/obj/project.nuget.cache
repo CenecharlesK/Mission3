@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "c/+uXdM54UA=",
+  "success": true,
+  "projectFilePath": "C:\\BtsSio_2eme\\AP\\Mission 3\\KEVIN444\\gsbRapport\\gsbRapport\\ApplicCR.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\cenec\\.nuget\\packages\\entityframework\\6.5.1\\entityframework.6.5.1.nupkg.sha512",
+    "C:\\Users\\cenec\\.nuget\\packages\\system.data.sqlclient\\4.9.0\\system.data.sqlclient.4.9.0.nupkg.sha512"
+  ],
+  "logs": []
+}

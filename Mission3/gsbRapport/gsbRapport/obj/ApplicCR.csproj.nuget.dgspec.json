@@ -1,0 +1,74 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\BtsSio_2eme\\AP\\Mission 3\\KEVIN444\\gsbRapport\\gsbRapport\\ApplicCR.csproj": {}
+  },
+  "projects": {
+    "C:\\BtsSio_2eme\\AP\\Mission 3\\KEVIN444\\gsbRapport\\gsbRapport\\ApplicCR.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\BtsSio_2eme\\AP\\Mission 3\\KEVIN444\\gsbRapport\\gsbRapport\\ApplicCR.csproj",
+        "projectName": "gsbRapport",
+        "projectPath": "C:\\BtsSio_2eme\\AP\\Mission 3\\KEVIN444\\gsbRapport\\gsbRapport\\ApplicCR.csproj",
+        "packagesPath": "C:\\Users\\cenec\\.nuget\\packages\\",
+        "outputPath": "C:\\BtsSio_2eme\\AP\\Mission 3\\KEVIN444\\gsbRapport\\gsbRapport\\obj\\",
+        "projectStyle": "PackageReference",
+        "skipContentFileWrite": true,
+        "UsingMicrosoftNETSdk": false,
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\cenec\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net472"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net472": {
+            "projectReferences": {}
+          }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net472": {
+          "dependencies": {
+            "EntityFramework": {
+              "target": "Package",
+              "version": "[6.5.1, )"
+            },
+            "System.Data.SqlClient": {
+              "target": "Package",
+              "version": "[4.9.0, )"
+            }
+          }
+        }
+      },
+      "runtimes": {
+        "win": {
+          "#import": []
+        },
+        "win-arm64": {
+          "#import": []
+        },
+        "win-x64": {
+          "#import": []
+        },
+        "win-x86": {
+          "#import": []
+        }
+      }
+    }
+  }
+}
